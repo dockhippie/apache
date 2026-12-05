@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/alpine:latest-arm@sha256:89afaf7a9546c80cb84a977220f21fc71d0de2f08e0f0f6f5685f8081e804a80
+FROM ghcr.io/dockhippie/alpine:latest-arm@sha256:6055127fb0c1682b8a5cded7f614109833296bea623b3dad7dd113e782f94b96
 
 VOLUME ["/etc/apache2/custom.d"]
 EXPOSE 8080
